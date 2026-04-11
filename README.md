@@ -8,7 +8,6 @@ In this folder/directory there are three executable files: `GoL-standalone.exe`,
 **`GoL-standalone.exe`**
 - Microsoft Windows executable with SFML and all of its dependencies statically linked.
 - It should run without requiring any additional libraries to be installed.
-- The exact command used to compile this executable can be found in `tasks.json` inside the `.vscode` folder, under the comment `standalone-release`.
 
 **`GoL-static`**
 - Linux executable with only SFML statically linked.
