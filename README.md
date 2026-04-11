@@ -1,5 +1,5 @@
 # Game of Life (GoL)
-by Ondřej Hůlka
+by Nerez83 (Andy)
 
 ## Binaries
 
